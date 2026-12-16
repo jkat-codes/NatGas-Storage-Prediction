@@ -1,0 +1,8 @@
+# Ignore venv
+venv/
+
+# Ignore all data
+data/
+
+# Ignore environment
+.env
