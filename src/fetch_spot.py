@@ -23,7 +23,7 @@ params = {
     "api_key": eia_api_key,
     "frequency": "daily",
     "data[0]": "value",
-    "facets[series][]": "RNGWHHD",  
+    "facets[series][]": "RNGWHHD",
     "start": "2010-01-01",
     "sort[0][column]": "period",
     "sort[0][direction]": "asc",
